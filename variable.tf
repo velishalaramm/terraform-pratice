@@ -27,11 +27,6 @@ variable "instance_names" {
       volume_size   = 8
       name          = "Web Server Instance"
     },
-    "instance2" = {
-      instance_type = "c7i-flex.large"
-      volume_size   = 16
-      name          = "Database Instance"
-    },
     "instance3" = {
       instance_type = "t3.micro"
       volume_size   = 12
