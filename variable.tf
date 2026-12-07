@@ -10,7 +10,7 @@ variable "ami_id" {
 variable "key_name" {
   description = "The name of the key pair to use for the instance"
   type        = string
-  default     = "my-key-pair" # Replace with your own key pair name
+  default     = "pratice" # Replace with your own key pair name
 }
 
 
