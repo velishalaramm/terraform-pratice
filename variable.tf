@@ -36,6 +36,11 @@ variable "instance_names" {
       instance_type = "t3.micro"
       volume_size   = 12
       name          = "Application Server Instance"
+    },
+    "instance4" = {
+      instance_type = "t3.micro"
+      volume_size   = 8
+      name          = "Backup Server Instance"
     }
   }
 }
