@@ -9,5 +9,7 @@ resource "aws_instance" "myinstance" {
   tags = {
     Name = each.value.name
   }
-  
+lifecycle {
+    prevent_destroy = true
+  }
 }
